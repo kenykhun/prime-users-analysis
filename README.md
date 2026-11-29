@@ -6,7 +6,7 @@ My first data analysis project. I used SQL, Excel and Power BI to look at who us
 streaming service. **The data is simulated, so the results are for practice, not about real customers.**
 
 ## 1. Business problem
-A streaming service wants to know more about its users. I tried to answer three questions:
+A streaming service wants to know more about its users, so I tried to answer three questions:
 1. Do younger users use smartphones more?
 2. Do people who use the service more often have auto-renew switched on more often?
 3. What are the favourite genres of men and women?
@@ -110,9 +110,3 @@ What it does, in plain words:
 - `excel/` the workbook with PivotTables
 - `powerbi/` the dashboard file and a PDF
 - `images/` screenshots
-
-## 10. How to run it yourself
-1. Create a PostgreSQL database and run `sql/01_create_table.sql`.
-2. Import your CSV into `prime_users_raw` (the dataset is not included).
-3. Run `sql/02`, `03` and `04` in order.
-4. Open the Excel and Power BI files.
